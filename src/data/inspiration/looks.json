@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "look-01",
+    "univers": "Streetwear",
+    "titre": "Acid Drop",
+    "article": "Hoodie oversize",
+    "couleur": "#0a0a0a",
+    "motif": "tie",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-02",
+    "univers": "Streetwear",
+    "titre": "Night Camo",
+    "article": "T-shirt oversize",
+    "couleur": "#1f2a24",
+    "motif": "camo1",
+    "couleurMotif": "#3d5a45",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-03",
+    "univers": "Streetwear",
+    "titre": "Checker Riot",
+    "article": "Pull oversize",
+    "couleur": "#f0f0f0",
+    "motif": "d8",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-04",
+    "univers": "Streetwear",
+    "titre": "Concrete",
+    "article": "Veste bomber",
+    "couleur": "#3d3d3d",
+    "motif": "grain",
+    "couleurMotif": "#ffffff",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-05",
+    "univers": "Streetwear",
+    "titre": "Neon Waves",
+    "article": "Débardeur oversize",
+    "couleur": "#0a0a0a",
+    "motif": "vag",
+    "couleurMotif": "#00f0ff",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-06",
+    "univers": "Sport collectif",
+    "titre": "Derby Night",
+    "article": "Maillot",
+    "couleur": "#1a2f8a",
+    "motif": "rvl",
+    "couleurMotif": "#ffffff",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-07",
+    "univers": "Sport collectif",
+    "titre": "Pitch Racing",
+    "article": "Short",
+    "couleur": "#0a0a0a",
+    "motif": "race",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-08",
+    "univers": "Sport collectif",
+    "titre": "Ballon Hexa",
+    "article": "Ballon de football",
+    "couleur": "#f0f0f0",
+    "motif": "hex",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-09",
+    "univers": "Sport collectif",
+    "titre": "Court Fire",
+    "article": "Ballon de basket-ball",
+    "couleur": "#e8641e",
+    "motif": "gri",
+    "couleurMotif": "#3a1a08",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-10",
+    "univers": "Sport collectif",
+    "titre": "Training Pro",
+    "article": "Survêtement",
+    "couleur": "#1c1c1c",
+    "motif": "pin",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-11",
+    "univers": "Combat & arts martiaux",
+    "titre": "Fight Camp",
+    "article": "Rashguard",
+    "couleur": "#0a0a0a",
+    "motif": "chev",
+    "couleurMotif": "#c41e3a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-12",
+    "univers": "Combat & arts martiaux",
+    "titre": "Dojo Blanc",
+    "article": "Judogi",
+    "couleur": "#f0f0f0",
+    "motif": "pin",
+    "couleurMotif": "#1a2f8a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-13",
+    "univers": "Combat & arts martiaux",
+    "titre": "Ceinture Noire",
+    "article": "Karategi",
+    "couleur": "#0a0a0a",
+    "motif": "rvf",
+    "couleurMotif": "#c41e3a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-14",
+    "univers": "Combat & arts martiaux",
+    "titre": "Ring Gold",
+    "article": "Short de combat",
+    "couleur": "#1a1a1a",
+    "motif": "rd",
+    "couleurMotif": "#c8922a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-15",
+    "univers": "Combat & arts martiaux",
+    "titre": "Sparring Marbre",
+    "article": "Gants de boxe",
+    "couleur": "#7a0f1f",
+    "motif": "mar",
+    "couleurMotif": "#ffffff",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-16",
+    "univers": "Fitness & musculation",
+    "titre": "Iron Pump",
+    "article": "Gilet lesté",
+    "couleur": "#0a0a0a",
+    "motif": "carb",
+    "couleurMotif": "#888888",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-17",
+    "univers": "Fitness & musculation",
+    "titre": "Pump Cover",
+    "article": "Legging classique",
+    "couleur": "#1a1a1a",
+    "motif": "scan",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-18",
+    "univers": "Fitness & musculation",
+    "titre": "Lift Club",
+    "article": "T-shirt manches courtes",
+    "couleur": "#5c4a9e",
+    "motif": "aur",
+    "couleurMotif": "#ff4ecd",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-19",
+    "univers": "Fitness & musculation",
+    "titre": "Heavy Duty",
+    "article": "Short cargo",
+    "couleur": "#2d3a2a",
+    "motif": "camo3",
+    "couleurMotif": "#6b7a4a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-20",
+    "univers": "Fitness & musculation",
+    "titre": "Half Tone",
+    "article": "Débardeur oversize",
+    "couleur": "#1c1c1c",
+    "motif": "half",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-21",
+    "univers": "Casual & ville",
+    "titre": "Sable Studio",
+    "article": "Pantalon cargo",
+    "couleur": "#c9b79c",
+    "motif": "sable",
+    "couleurMotif": "#7a6a4a",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-22",
+    "univers": "Casual & ville",
+    "titre": "Midnight Vichy",
+    "article": "Jogger slim",
+    "couleur": "#0a0a0a",
+    "motif": "vichy",
+    "couleurMotif": "#ffffff",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-23",
+    "univers": "Casual & ville",
+    "titre": "Aquarelle",
+    "article": "Pull oversize",
+    "couleur": "#e8dcc4",
+    "motif": "aqu",
+    "couleurMotif": "#5c4a9e",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-24",
+    "univers": "Casual & ville",
+    "titre": "Cap Racing",
+    "article": "Casquette",
+    "couleur": "#0a0a0a",
+    "motif": "chev",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-25",
+    "univers": "Casual & ville",
+    "titre": "Sac Tartan",
+    "article": "Sac à dos",
+    "couleur": "#1a2f8a",
+    "motif": "tart",
+    "couleurMotif": "#ffffff",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-26",
+    "univers": "Streetwear",
+    "titre": "Blackout",
+    "article": "Hoodie oversize",
+    "couleur": "#0a0a0a",
+    "motif": "graff",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-27",
+    "univers": "Streetwear",
+    "titre": "Voltage",
+    "article": "Veste bomber",
+    "couleur": "#292929",
+    "motif": "flam",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-28",
+    "univers": "Streetwear",
+    "titre": "Spray Paint",
+    "article": "Sweatshirt à capuche",
+    "couleur": "#e8dcc4",
+    "motif": "eclair",
+    "couleurMotif": "#d9534f",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-29",
+    "univers": "Streetwear",
+    "titre": "Gridlock",
+    "article": "Casquette",
+    "couleur": "#3b2a1e",
+    "motif": "speed",
+    "couleurMotif": "#00c2d1",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-30",
+    "univers": "Streetwear",
+    "titre": "Metro Line",
+    "article": "Pull oversize",
+    "couleur": "#1a1a1a",
+    "motif": "half",
+    "couleurMotif": "#ff8c42",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-31",
+    "univers": "Streetwear",
+    "titre": "Static",
+    "article": "Hoodie zippé",
+    "couleur": "#383838",
+    "motif": "halfr",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-32",
+    "univers": "Streetwear",
+    "titre": "Overdrive",
+    "article": "Jogger slim",
+    "couleur": "#173f6d",
+    "motif": "soleil",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-33",
+    "univers": "Streetwear",
+    "titre": "Chrome Rush",
+    "article": "T-shirt oversize",
+    "couleur": "#4a5240",
+    "motif": "spl",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-34",
+    "univers": "Streetwear",
+    "titre": "Underground",
+    "article": "Débardeur oversize",
+    "couleur": "#292929",
+    "motif": "encre",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-35",
+    "univers": "Sport collectif",
+    "titre": "Derby Day",
+    "article": "Short",
+    "couleur": "#d31743",
+    "motif": "rvf",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-36",
+    "univers": "Sport collectif",
+    "titre": "Finale",
+    "article": "Ballon de basket-ball",
+    "couleur": "#f0f0f0",
+    "motif": "racing2",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-37",
+    "univers": "Sport collectif",
+    "titre": "Tribune",
+    "article": "Short basketteur",
+    "couleur": "#173f6d",
+    "motif": "chev",
+    "couleurMotif": "#e8c200",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-38",
+    "univers": "Sport collectif",
+    "titre": "Coup d’envoi",
+    "article": "Maillot",
+    "couleur": "#ff661a",
+    "motif": "chevs",
+    "couleurMotif": "#1a2f8a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-39",
+    "univers": "Sport collectif",
+    "titre": "Ligne de touche",
+    "article": "Ballon de football",
+    "couleur": "#0a0a0a",
+    "motif": "marin",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-40",
+    "univers": "Sport collectif",
+    "titre": "Mi-temps",
+    "article": "Maillot de gardien",
+    "couleur": "#2d6d17",
+    "motif": "bloc-h",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-41",
+    "univers": "Sport collectif",
+    "titre": "Prolongations",
+    "article": "Ballon de handball",
+    "couleur": "#6d1717",
+    "motif": "bloc-v",
+    "couleurMotif": "#e8c200",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-42",
+    "univers": "Sport collectif",
+    "titre": "Capitaine",
+    "article": "Survêtement",
+    "couleur": "#173ca1",
+    "motif": "bloc-d",
+    "couleurMotif": "#e8c200",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-43",
+    "univers": "Sport collectif",
+    "titre": "Carré d’as",
+    "article": "Chasubles",
+    "couleur": "#f0f0f0",
+    "motif": "bloc3",
+    "couleurMotif": "#c41e3a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-44",
+    "univers": "Combat & arts martiaux",
+    "titre": "Dojo Noir",
+    "article": "Judogi",
+    "couleur": "#f0f0f0",
+    "motif": "chev2",
+    "couleurMotif": "#c41e3a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-45",
+    "univers": "Combat & arts martiaux",
+    "titre": "Tatami",
+    "article": "Gi de jiu-jitsu",
+    "couleur": "#173f6d",
+    "motif": "rdl",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-46",
+    "univers": "Combat & arts martiaux",
+    "titre": "Kiai",
+    "article": "T-shirt technique",
+    "couleur": "#0a0a0a",
+    "motif": "grecque",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-47",
+    "univers": "Combat & arts martiaux",
+    "titre": "Ceinture Rouge",
+    "article": "Rashguard",
+    "couleur": "#f0f0f0",
+    "motif": "cer",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-48",
+    "univers": "Combat & arts martiaux",
+    "titre": "Round Final",
+    "article": "Karategi",
+    "couleur": "#2f3a33",
+    "motif": "soleil",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-49",
+    "univers": "Combat & arts martiaux",
+    "titre": "Gong",
+    "article": "Kimono",
+    "couleur": "#0a0a0a",
+    "motif": "zig",
+    "couleurMotif": "#c41e3a",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-50",
+    "univers": "Combat & arts martiaux",
+    "titre": "Esprit Samouraï",
+    "article": "Débardeur technique",
+    "couleur": "#1a1a1a",
+    "motif": "seig",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-51",
+    "univers": "Combat & arts martiaux",
+    "titre": "Garde Haute",
+    "article": "Short de combat",
+    "couleur": "#2f3a33",
+    "motif": "flam",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-52",
+    "univers": "Combat & arts martiaux",
+    "titre": "Ippon",
+    "article": "Taekwondogi",
+    "couleur": "#6d1717",
+    "motif": "camo4",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-53",
+    "univers": "Fitness & musculation",
+    "titre": "Pump Day",
+    "article": "Débardeur de sport",
+    "couleur": "#5317a1",
+    "motif": "halfr",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-54",
+    "univers": "Fitness & musculation",
+    "titre": "Rep Zéro",
+    "article": "Crop top",
+    "couleur": "#6d1717",
+    "motif": "gv",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-55",
+    "univers": "Fitness & musculation",
+    "titre": "Haltères",
+    "article": "Sac de musculation",
+    "couleur": "#0a0a0a",
+    "motif": "gh",
+    "couleurMotif": "#00c2d1",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-56",
+    "univers": "Fitness & musculation",
+    "titre": "Cardio Zone",
+    "article": "Short de sport",
+    "couleur": "#292929",
+    "motif": "gd",
+    "couleurMotif": "#ff4ecd",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-57",
+    "univers": "Fitness & musculation",
+    "titre": "Full Burn",
+    "article": "Top brassière",
+    "couleur": "#6d1717",
+    "motif": "speed",
+    "couleurMotif": "#7bc58f",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-58",
+    "univers": "Fitness & musculation",
+    "titre": "Squat Club",
+    "article": "Sac de sport",
+    "couleur": "#f0f0f0",
+    "motif": "zig2",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-59",
+    "univers": "Fitness & musculation",
+    "titre": "Dernière Série",
+    "article": "Legging de sport",
+    "couleur": "#292929",
+    "motif": "maille",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-60",
+    "univers": "Fitness & musculation",
+    "titre": "Warm Up",
+    "article": "T-shirt manches courtes",
+    "couleur": "#173f6d",
+    "motif": "cote",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-61",
+    "univers": "Fitness & musculation",
+    "titre": "Iron Mind",
+    "article": "Legging push-up",
+    "couleur": "#f0f0f0",
+    "motif": "mpois",
+    "couleurMotif": "#ff4ecd",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-62",
+    "univers": "Casual & ville",
+    "titre": "Dimanche",
+    "article": "Polo classique",
+    "couleur": "#3b2a1e",
+    "motif": "madras",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-63",
+    "univers": "Casual & ville",
+    "titre": "Terrasse",
+    "article": "Casquette",
+    "couleur": "#858585",
+    "motif": "argyle",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-64",
+    "univers": "Casual & ville",
+    "titre": "Rue du Marché",
+    "article": "Bob",
+    "couleur": "#e8dcc4",
+    "motif": "pdp",
+    "couleurMotif": "#1f3a5f",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-65",
+    "univers": "Casual & ville",
+    "titre": "Café Crème",
+    "article": "Jogger slim",
+    "couleur": "#173f6d",
+    "motif": "tatt",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-66",
+    "univers": "Casual & ville",
+    "titre": "Citadin",
+    "article": "Polo classique",
+    "couleur": "#858585",
+    "motif": "fen",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-67",
+    "univers": "Casual & ville",
+    "titre": "Brunch",
+    "article": "Casquette",
+    "couleur": "#c9b79c",
+    "motif": "d16",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-68",
+    "univers": "Casual & ville",
+    "titre": "Late Night",
+    "article": "Bob",
+    "couleur": "#173f6d",
+    "motif": "pin",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-69",
+    "univers": "Casual & ville",
+    "titre": "Balade",
+    "article": "Jogger slim",
+    "couleur": "#6b6b4a",
+    "motif": "rvf",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-70",
+    "univers": "Casual & ville",
+    "titre": "Weekend",
+    "article": "Polo classique",
+    "couleur": "#c9b79c",
+    "motif": "lin",
+    "couleurMotif": "#7b3f00",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-71",
+    "univers": "Wax & héritage",
+    "titre": "Pagne Royal",
+    "article": "T-shirt oversize",
+    "couleur": "#e8dcc4",
+    "motif": "wax1",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-72",
+    "univers": "Wax & héritage",
+    "titre": "Fierté",
+    "article": "Foulard",
+    "couleur": "#a15717",
+    "motif": "wax2",
+    "couleurMotif": "#e8c200",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-73",
+    "univers": "Wax & héritage",
+    "titre": "Cercles d’Or",
+    "article": "Combinaison short",
+    "couleur": "#d39517",
+    "motif": "wax3",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-74",
+    "univers": "Wax & héritage",
+    "titre": "Savane",
+    "article": "Robe chemise",
+    "couleur": "#0a0a0a",
+    "motif": "kente",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-75",
+    "univers": "Wax & héritage",
+    "titre": "Héritage",
+    "article": "T-shirt oversize",
+    "couleur": "#a15717",
+    "motif": "bogo",
+    "couleurMotif": "#00c2d1",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-76",
+    "univers": "Wax & héritage",
+    "titre": "Tissé Main",
+    "article": "Foulard",
+    "couleur": "#6d1717",
+    "motif": "cauris",
+    "couleurMotif": "#00c2d1",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-77",
+    "univers": "Wax & héritage",
+    "titre": "Marché Coloré",
+    "article": "Combinaison short",
+    "couleur": "#0a0a0a",
+    "motif": "ndop",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-78",
+    "univers": "Wax & héritage",
+    "titre": "Soleil Levant",
+    "article": "Robe chemise",
+    "couleur": "#5317a1",
+    "motif": "losc",
+    "couleurMotif": "#e8c200",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-79",
+    "univers": "Wax & héritage",
+    "titre": "Étoffe Rare",
+    "article": "T-shirt oversize",
+    "couleur": "#6d1717",
+    "motif": "mosaiq",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-80",
+    "univers": "Wax & héritage",
+    "titre": "Fête du Village",
+    "article": "Foulard",
+    "couleur": "#2d6d17",
+    "motif": "hexp",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-81",
+    "univers": "Wax & héritage",
+    "titre": "Indigo Nuit",
+    "article": "Combinaison short",
+    "couleur": "#5317a1",
+    "motif": "cubes",
+    "couleurMotif": "#00c2d1",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-82",
+    "univers": "Wax & héritage",
+    "titre": "Terre Rouge",
+    "article": "Robe chemise",
+    "couleur": "#173f6d",
+    "motif": "rosace",
+    "couleurMotif": "#00c2d1",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-83",
+    "univers": "Wax & héritage",
+    "titre": "Cauris Blancs",
+    "article": "T-shirt oversize",
+    "couleur": "#2d6d17",
+    "motif": "tria",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-84",
+    "univers": "Wax & héritage",
+    "titre": "Éclat Doré",
+    "article": "Foulard",
+    "couleur": "#e8dcc4",
+    "motif": "seig",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-85",
+    "univers": "Nature & bambou",
+    "titre": "Bambouseraie",
+    "article": "Sac à dos",
+    "couleur": "#6b6b4a",
+    "motif": "bambou",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-86",
+    "univers": "Nature & bambou",
+    "titre": "Sous-bois",
+    "article": "Débardeur classique",
+    "couleur": "#2f3a33",
+    "motif": "feuil",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-87",
+    "univers": "Nature & bambou",
+    "titre": "Pluie Fine",
+    "article": "Chemise oxford",
+    "couleur": "#f8ece2",
+    "motif": "palme",
+    "couleurMotif": "#1d1d1f",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-88",
+    "univers": "Nature & bambou",
+    "titre": "Jardin Zen",
+    "article": "Veste coupe-vent",
+    "couleur": "#1773a1",
+    "motif": "herbe",
+    "couleurMotif": "#1d1d1f",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-89",
+    "univers": "Nature & bambou",
+    "titre": "Feuille d’Automne",
+    "article": "Pantalon de jogging",
+    "couleur": "#2f3a33",
+    "motif": "fleur",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-90",
+    "univers": "Nature & bambou",
+    "titre": "Mousse",
+    "article": "Hoodie classique",
+    "couleur": "#e8dcc4",
+    "motif": "ceris",
+    "couleurMotif": "#1d1d1f",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-91",
+    "univers": "Nature & bambou",
+    "titre": "Rosée",
+    "article": "Sweatshirt classique",
+    "couleur": "#1773a1",
+    "motif": "pluie",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-92",
+    "univers": "Nature & bambou",
+    "titre": "Cerisier",
+    "article": "Bonnet",
+    "couleur": "#c9b79c",
+    "motif": "camo6",
+    "couleurMotif": "#1d1d1f",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-93",
+    "univers": "Nature & bambou",
+    "titre": "Forêt Brumeuse",
+    "article": "T-shirt manches longues",
+    "couleur": "#e8dcc4",
+    "motif": "camo3",
+    "couleurMotif": "#1d1d1f",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-94",
+    "univers": "Nature & bambou",
+    "titre": "Prairie",
+    "article": "Pull classique",
+    "couleur": "#1a1a1a",
+    "motif": "aqu",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-95",
+    "univers": "Nature & bambou",
+    "titre": "Sentier",
+    "article": "Sac à dos",
+    "couleur": "#c9b79c",
+    "motif": "marb2",
+    "couleurMotif": "#1d1d1f",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-96",
+    "univers": "Nature & bambou",
+    "titre": "Canopée",
+    "article": "Débardeur classique",
+    "couleur": "#4a5240",
+    "motif": "eau",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-97",
+    "univers": "Nature & bambou",
+    "titre": "Source",
+    "article": "Chemise oxford",
+    "couleur": "#1a1a1a",
+    "motif": "vag",
+    "couleurMotif": "#7bc58f",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-98",
+    "univers": "Nature & bambou",
+    "titre": "Brume du Matin",
+    "article": "Veste coupe-vent",
+    "couleur": "#6b6b4a",
+    "motif": "houle",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-99",
+    "univers": "Minimaliste",
+    "titre": "Essentiel",
+    "article": "Veste légère",
+    "couleur": "#f0f0f0",
+    "motif": "pin",
+    "couleurMotif": "#d7d7d7",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-100",
+    "univers": "Minimaliste",
+    "titre": "Blanc Cassé",
+    "article": "T-shirt slim fit",
+    "couleur": "#1a1a1a",
+    "motif": "rvf",
+    "couleurMotif": "#343434",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-101",
+    "univers": "Minimaliste",
+    "titre": "Pierre",
+    "article": "Pantalon chino",
+    "couleur": "#292929",
+    "motif": "rhf",
+    "couleurMotif": "#434343",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-102",
+    "univers": "Minimaliste",
+    "titre": "Ton sur Ton",
+    "article": "Veste légère",
+    "couleur": "#f0f0f0",
+    "motif": "d32",
+    "couleurMotif": "#d7d7d7",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-103",
+    "univers": "Minimaliste",
+    "titre": "Sobre",
+    "article": "T-shirt slim fit",
+    "couleur": "#858585",
+    "motif": "grain",
+    "couleurMotif": "#9f9f9f",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-104",
+    "univers": "Minimaliste",
+    "titre": "Calme",
+    "article": "Pantalon chino",
+    "couleur": "#292929",
+    "motif": "lin",
+    "couleurMotif": "#434343",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-105",
+    "univers": "Minimaliste",
+    "titre": "Neutre",
+    "article": "Veste légère",
+    "couleur": "#e8dcc4",
+    "motif": "toile",
+    "couleurMotif": "#cfc3ab",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-106",
+    "univers": "Minimaliste",
+    "titre": "Lin Naturel",
+    "article": "T-shirt slim fit",
+    "couleur": "#858585",
+    "motif": "papier",
+    "couleurMotif": "#9f9f9f",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-107",
+    "univers": "Minimaliste",
+    "titre": "Béton Clair",
+    "article": "Pantalon chino",
+    "couleur": "#f0f0f0",
+    "motif": "metal",
+    "couleurMotif": "#d7d7d7",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-108",
+    "univers": "Minimaliste",
+    "titre": "Sable Fin",
+    "article": "Veste légère",
+    "couleur": "#e8dcc4",
+    "motif": "bruit",
+    "couleurMotif": "#cfc3ab",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-109",
+    "univers": "Minimaliste",
+    "titre": "Nuage",
+    "article": "T-shirt slim fit",
+    "couleur": "#c9b79c",
+    "motif": "cote",
+    "couleurMotif": "#b09e83",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-110",
+    "univers": "Minimaliste",
+    "titre": "Épure",
+    "article": "Pantalon chino",
+    "couleur": "#f0f0f0",
+    "motif": "maille",
+    "couleurMotif": "#d7d7d7",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-111",
+    "univers": "Minimaliste",
+    "titre": "Silence",
+    "article": "Veste légère",
+    "couleur": "#1a1a1a",
+    "motif": "mpois",
+    "couleurMotif": "#343434",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-112",
+    "univers": "Minimaliste",
+    "titre": "Basique Plus",
+    "article": "T-shirt slim fit",
+    "couleur": "#c9b79c",
+    "motif": "fen",
+    "couleurMotif": "#b09e83",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-113",
+    "univers": "Premium & broderie",
+    "titre": "Maison",
+    "article": "Veste en cuir",
+    "couleur": "#173f6d",
+    "motif": "pdp",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-114",
+    "univers": "Premium & broderie",
+    "titre": "Atelier",
+    "article": "Veste bomber",
+    "couleur": "#e8dcc4",
+    "motif": "tatt",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-115",
+    "univers": "Premium & broderie",
+    "titre": "Signature",
+    "article": "Trench coat",
+    "couleur": "#2f3a33",
+    "motif": "argyle",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-116",
+    "univers": "Premium & broderie",
+    "titre": "Héritage Noir",
+    "article": "Casquette",
+    "couleur": "#173f6d",
+    "motif": "grecque",
+    "couleurMotif": "#c0c0c0",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-117",
+    "univers": "Premium & broderie",
+    "titre": "Bleu Nuit",
+    "article": "Polo classique",
+    "couleur": "#292929",
+    "motif": "rosace",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-118",
+    "univers": "Premium & broderie",
+    "titre": "Bordeaux Club",
+    "article": "Manteau long",
+    "couleur": "#2f3a33",
+    "motif": "losc",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-119",
+    "univers": "Premium & broderie",
+    "titre": "Cuir & Lin",
+    "article": "Chemise oxford",
+    "couleur": "#3b2a1e",
+    "motif": "carrn",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-120",
+    "univers": "Premium & broderie",
+    "titre": "Édition Limitée",
+    "article": "Doudoune",
+    "couleur": "#292929",
+    "motif": "pin",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-121",
+    "univers": "Premium & broderie",
+    "titre": "Gentleman",
+    "article": "Blouson zippé",
+    "couleur": "#0a0a0a",
+    "motif": "fen",
+    "couleurMotif": "#c0c0c0",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-122",
+    "univers": "Premium & broderie",
+    "titre": "Soirée",
+    "article": "Pull à col V",
+    "couleur": "#3b2a1e",
+    "motif": "cuir",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-123",
+    "univers": "Premium & broderie",
+    "titre": "Cachemire",
+    "article": "Veste en cuir",
+    "couleur": "#3f122a",
+    "motif": "papier",
+    "couleurMotif": "#c9a24b",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-124",
+    "univers": "Premium & broderie",
+    "titre": "Or Discret",
+    "article": "Veste bomber",
+    "couleur": "#0a0a0a",
+    "motif": "lin",
+    "couleurMotif": "#e8dcc4",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-125",
+    "univers": "Premium & broderie",
+    "titre": "Archive",
+    "article": "Trench coat",
+    "couleur": "#e8dcc4",
+    "motif": "jean",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-126",
+    "univers": "Premium & broderie",
+    "titre": "Collection Privée",
+    "article": "Casquette",
+    "couleur": "#3f122a",
+    "motif": "d16",
+    "couleurMotif": "#c0c0c0",
+    "techniqueIndex": 1
+  },
+  {
+    "id": "look-127",
+    "univers": "Été & vacances",
+    "titre": "Plage Blanche",
+    "article": "Sac seau",
+    "couleur": "#e8dcc4",
+    "motif": "seig",
+    "couleurMotif": "#1f3a5f",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-128",
+    "univers": "Été & vacances",
+    "titre": "Lagon",
+    "article": "Paréo",
+    "couleur": "#e98935",
+    "motif": "houle",
+    "couleurMotif": "#1f3a5f",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-129",
+    "univers": "Été & vacances",
+    "titre": "Coucher de Soleil",
+    "article": "Chemise manches courtes",
+    "couleur": "#d3c717",
+    "motif": "vag2",
+    "couleurMotif": "#2d8a5a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-130",
+    "univers": "Été & vacances",
+    "titre": "Sorbet",
+    "article": "Robe fluide",
+    "couleur": "#f0f0f0",
+    "motif": "vag3",
+    "couleurMotif": "#2d8a5a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-131",
+    "univers": "Été & vacances",
+    "titre": "Palmeraie",
+    "article": "Maillot de bain",
+    "couleur": "#e98935",
+    "motif": "palme",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-132",
+    "univers": "Été & vacances",
+    "titre": "Escale",
+    "article": "Débardeur oversize",
+    "couleur": "#17a160",
+    "motif": "fleur",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-133",
+    "univers": "Été & vacances",
+    "titre": "Vagues d’Été",
+    "article": "Short cargo",
+    "couleur": "#f0f0f0",
+    "motif": "feuil",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-134",
+    "univers": "Été & vacances",
+    "titre": "Hamac",
+    "article": "Short de bain",
+    "couleur": "#1795d3",
+    "motif": "soleil",
+    "couleurMotif": "#f0f0f0",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-135",
+    "univers": "Été & vacances",
+    "titre": "Cocktail",
+    "article": "T-shirt oversize",
+    "couleur": "#17a160",
+    "motif": "aur",
+    "couleurMotif": "#1f3a5f",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-136",
+    "univers": "Été & vacances",
+    "titre": "Brise Marine",
+    "article": "Bob",
+    "couleur": "#67bee9",
+    "motif": "gv",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-137",
+    "univers": "Été & vacances",
+    "titre": "Sable Chaud",
+    "article": "Sac seau",
+    "couleur": "#1795d3",
+    "motif": "pois2",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 0
+  },
+  {
+    "id": "look-138",
+    "univers": "Été & vacances",
+    "titre": "Corail",
+    "article": "Paréo",
+    "couleur": "#ed97ab",
+    "motif": "confet",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-139",
+    "univers": "Été & vacances",
+    "titre": "Mangue",
+    "article": "Chemise manches courtes",
+    "couleur": "#67bee9",
+    "motif": "marin",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 2
+  },
+  {
+    "id": "look-140",
+    "univers": "Été & vacances",
+    "titre": "Île Déserte",
+    "article": "Robe fluide",
+    "couleur": "#e8dcc4",
+    "motif": "rhl",
+    "couleurMotif": "#0a0a0a",
+    "techniqueIndex": 0
+  }
+]

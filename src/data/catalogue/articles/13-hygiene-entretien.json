@@ -1,0 +1,313 @@
+{
+  "categorieId": "13-hygiene-entretien",
+  "articles": [
+    {
+      "id": "13-serviette",
+      "nom": "Serviette",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-serviette-microfibre",
+      "nom": "Serviette microfibre",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-lingette-desinfectante",
+      "nom": "Lingette désinfectante",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-spray-desinfectant",
+      "nom": "Spray désinfectant",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-gel-hydroalcoolique",
+      "nom": "Gel hydroalcoolique",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-savon",
+      "nom": "Savon",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-shampooing",
+      "nom": "Shampooing",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-gel-douche",
+      "nom": "Gel douche",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-desodorisant-de-sac",
+      "nom": "Désodorisant de sac",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-deodorant",
+      "nom": "Déodorant",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-lessive-sportive",
+      "nom": "Lessive sportive",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-spray-antibacterien",
+      "nom": "Spray antibactérien",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-nettoyant-pour-tapis",
+      "nom": "Nettoyant pour tapis",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-nettoyant-pour-gants",
+      "nom": "Nettoyant pour gants",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-nettoyant-pour-chaussures",
+      "nom": "Nettoyant pour chaussures",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-brosse-de-nettoyage",
+      "nom": "Brosse de nettoyage",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-chiffon",
+      "nom": "Chiffon",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-brosse-a-crampons",
+      "nom": "Brosse à crampons",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-desinfectant-pour-protege-dents",
+      "nom": "Désinfectant pour protège-dents",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-boite-a-protege-dents",
+      "nom": "Boîte à protège-dents",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-boite-a-lentilles-si-besoin",
+      "nom": "Boîte à lentilles si besoin",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-sac-a-linge-sale",
+      "nom": "Sac à linge sale",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-sac-etanche-pour-vetements-humides",
+      "nom": "Sac étanche pour vêtements humides",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-tapis-absorbant",
+      "nom": "Tapis absorbant",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-papier-essuie-tout",
+      "nom": "Papier essuie-tout",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-gants-jetables",
+      "nom": "Gants jetables",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-masque-jetable",
+      "nom": "Masque jetable",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "13-poubelle-de-vestiaire",
+      "nom": "Poubelle de vestiaire",
+      "categorieId": "13-hygiene-entretien",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    }
+  ]
+}

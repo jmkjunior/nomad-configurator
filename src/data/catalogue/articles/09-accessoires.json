@@ -1,0 +1,313 @@
+{
+  "categorieId": "09-accessoires",
+  "articles": [
+    {
+      "id": "09-ceinture-classique",
+      "nom": "Ceinture classique",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-ceinture-en-toile",
+      "nom": "Ceinture en toile",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-ceinture-large",
+      "nom": "Ceinture large",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-casquette",
+      "nom": "Casquette",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "cap",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-bonnet",
+      "nom": "Bonnet",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "cap",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-beanie",
+      "nom": "Beanie",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "cap",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-chapeau-fedora",
+      "nom": "Chapeau fedora",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "cap",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-bob",
+      "nom": "Bob",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "cap",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-echarpe-legere",
+      "nom": "Écharpe légère",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-echarpe-epaisse",
+      "nom": "Écharpe épaisse",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-foulard",
+      "nom": "Foulard",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-gants-legers",
+      "nom": "Gants légers",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-gants-dhiver",
+      "nom": "Gants d’hiver",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-lunettes-de-soleil",
+      "nom": "Lunettes de soleil",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-montre",
+      "nom": "Montre",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-bracelet",
+      "nom": "Bracelet",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-colliers",
+      "nom": "Colliers",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-boucles-doreilles",
+      "nom": "Boucles d’oreilles",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-bagues",
+      "nom": "Bagues",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-sac-a-main",
+      "nom": "Sac à main",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "bag",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-sac-a-dos",
+      "nom": "Sac à dos",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "bag",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-sac-bandouliere",
+      "nom": "Sac bandoulière",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "bag",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-sac-seau",
+      "nom": "Sac seau",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "bag",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-porte-monnaie",
+      "nom": "Porte-monnaie",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "bag",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-pochette",
+      "nom": "Pochette",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "bag",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-trousse-de-toilette",
+      "nom": "Trousse de toilette",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "bag",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-parapluie",
+      "nom": "Parapluie",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "09-parapluie-compact",
+      "nom": "Parapluie compact",
+      "categorieId": "09-accessoires",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    }
+  ]
+}

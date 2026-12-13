@@ -1,0 +1,72 @@
+{
+  "01-sports-collectifs": {
+    "nom": "Sports Collectifs",
+    "prixBase": 25000,
+    "statut": "estimation"
+  },
+  "02-sports-de-combat": {
+    "nom": "Sports de Combat",
+    "prixBase": 35000,
+    "statut": "estimation"
+  },
+  "03-arts-martiaux": {
+    "nom": "Arts Martiaux",
+    "prixBase": 30000,
+    "statut": "estimation"
+  },
+  "04-musculation": {
+    "nom": "Musculation",
+    "prixBase": 40000,
+    "statut": "estimation"
+  },
+  "05-hauts-quotidiens": {
+    "nom": "Hauts Quotidiens",
+    "prixBase": 35000,
+    "statut": "estimation"
+  },
+  "06-bas-quotidiens": {
+    "nom": "Bas Quotidiens",
+    "prixBase": 35000,
+    "statut": "estimation"
+  },
+  "07-vestes-exterieur": {
+    "nom": "Vestes & Extérieur",
+    "prixBase": 60000,
+    "statut": "estimation"
+  },
+  "08-sous-vetements": {
+    "nom": "Sous-vêtements",
+    "prixBase": 12000,
+    "statut": "estimation"
+  },
+  "09-accessoires": {
+    "nom": "Accessoires",
+    "prixBase": 20000,
+    "statut": "estimation"
+  },
+  "10-recuperation-maintien": {
+    "nom": "Récupération & Maintien",
+    "prixBase": 15000,
+    "statut": "estimation"
+  },
+  "11-transport-rangement": {
+    "nom": "Transport & Rangement",
+    "prixBase": 25000,
+    "statut": "estimation"
+  },
+  "12-arbitrage-coaching": {
+    "nom": "Arbitrage & Coaching",
+    "prixBase": 12000,
+    "statut": "estimation"
+  },
+  "13-hygiene-entretien": {
+    "nom": "Hygiène & Entretien",
+    "prixBase": 6000,
+    "statut": "estimation"
+  },
+  "14-vetements-de-saison": {
+    "nom": "Vêtements de Saison",
+    "prixBase": 35000,
+    "statut": "estimation"
+  }
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "id": "01-sports-collectifs",
+    "nom": "Sports Collectifs",
+    "emoji": "🏆",
+    "ordre": 1,
+    "numeroFichierOrigine": 1,
+    "nbArticles": 58,
+    "sousCategories": [
+      {
+        "id": "ballons-accessoires",
+        "nom": "Ballons & Accessoires"
+      },
+      {
+        "id": "materiel-de-terrain",
+        "nom": "Matériel de terrain"
+      },
+      {
+        "id": "tenues-protections",
+        "nom": "Tenues & Protections"
+      },
+      {
+        "id": "maintien",
+        "nom": "Maintien"
+      }
+    ]
+  },
+  {
+    "id": "02-sports-de-combat",
+    "nom": "Sports de Combat",
+    "emoji": "🥊",
+    "ordre": 2,
+    "numeroFichierOrigine": 2,
+    "nbArticles": 44,
+    "sousCategories": [
+      {
+        "id": "gants-protections",
+        "nom": "Gants & Protections"
+      },
+      {
+        "id": "equipements-de-frappe",
+        "nom": "Équipements de frappe"
+      },
+      {
+        "id": "tenues-accessoires",
+        "nom": "Tenues & Accessoires"
+      }
+    ]
+  },
+  {
+    "id": "03-arts-martiaux",
+    "nom": "Arts Martiaux",
+    "emoji": "🥋",
+    "ordre": 3,
+    "numeroFichierOrigine": 3,
+    "nbArticles": 38,
+    "sousCategories": [
+      {
+        "id": "tenues-traditionnelles",
+        "nom": "Tenues traditionnelles"
+      },
+      {
+        "id": "protections",
+        "nom": "Protections"
+      },
+      {
+        "id": "armes-dentrainement",
+        "nom": "Armes d’entraînement"
+      }
+    ]
+  },
+  {
+    "id": "04-musculation",
+    "nom": "Musculation",
+    "emoji": "💪",
+    "ordre": 4,
+    "numeroFichierOrigine": 4,
+    "nbArticles": 39,
+    "sousCategories": [
+      {
+        "id": "charges-libres",
+        "nom": "Charges libres"
+      },
+      {
+        "id": "machines-bancs",
+        "nom": "Machines & Bancs"
+      },
+      {
+        "id": "accessoires",
+        "nom": "Accessoires"
+      }
+    ]
+  },
+  {
+    "id": "05-hauts-quotidiens",
+    "nom": "Hauts Quotidiens",
+    "emoji": "👕",
+    "ordre": 5,
+    "numeroFichierOrigine": 5,
+    "nbArticles": 43,
+    "sousCategories": [
+      {
+        "id": "t-shirts-debardeurs",
+        "nom": "T-shirts & Débardeurs"
+      },
+      {
+        "id": "sweats-hoodies",
+        "nom": "Sweats & Hoodies"
+      },
+      {
+        "id": "autres-hauts",
+        "nom": "Autres hauts"
+      }
+    ]
+  },
+  {
+    "id": "06-bas-quotidiens",
+    "nom": "Bas Quotidiens",
+    "emoji": "👖",
+    "ordre": 6,
+    "numeroFichierOrigine": 6,
+    "nbArticles": 33,
+    "sousCategories": [
+      {
+        "id": "pantalons",
+        "nom": "Pantalons"
+      },
+      {
+        "id": "shorts-jupes",
+        "nom": "Shorts & Jupes"
+      }
+    ]
+  },
+  {
+    "id": "07-vestes-exterieur",
+    "nom": "Vestes & Extérieur",
+    "emoji": "🧥",
+    "ordre": 7,
+    "numeroFichierOrigine": 7,
+    "nbArticles": 23,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  },
+  {
+    "id": "08-sous-vetements",
+    "nom": "Sous-vêtements",
+    "emoji": "🩲",
+    "ordre": 8,
+    "numeroFichierOrigine": 8,
+    "nbArticles": 21,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  },
+  {
+    "id": "09-accessoires",
+    "nom": "Accessoires",
+    "emoji": "🧢",
+    "ordre": 9,
+    "numeroFichierOrigine": 10,
+    "nbArticles": 28,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  },
+  {
+    "id": "10-recuperation-maintien",
+    "nom": "Récupération & Maintien",
+    "emoji": "🩹",
+    "ordre": 10,
+    "numeroFichierOrigine": 11,
+    "nbArticles": 37,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  },
+  {
+    "id": "11-transport-rangement",
+    "nom": "Transport & Rangement",
+    "emoji": "🎒",
+    "ordre": 11,
+    "numeroFichierOrigine": 12,
+    "nbArticles": 39,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  },
+  {
+    "id": "12-arbitrage-coaching",
+    "nom": "Arbitrage & Coaching",
+    "emoji": "📣",
+    "ordre": 12,
+    "numeroFichierOrigine": 13,
+    "nbArticles": 31,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  },
+  {
+    "id": "13-hygiene-entretien",
+    "nom": "Hygiène & Entretien",
+    "emoji": "🧼",
+    "ordre": 13,
+    "numeroFichierOrigine": 14,
+    "nbArticles": 28,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  },
+  {
+    "id": "14-vetements-de-saison",
+    "nom": "Vêtements de Saison",
+    "emoji": "☀️",
+    "ordre": 14,
+    "numeroFichierOrigine": 15,
+    "nbArticles": 12,
+    "sousCategories": [
+      {
+        "id": "general",
+        "nom": "Général"
+      }
+    ]
+  }
+]

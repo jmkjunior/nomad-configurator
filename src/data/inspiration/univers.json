@@ -1,0 +1,52 @@
+[
+  {
+    "id": "streetwear",
+    "nom": "Streetwear",
+    "description": "Silhouettes oversize et contrastes forts"
+  },
+  {
+    "id": "sport-collectif",
+    "nom": "Sport collectif",
+    "description": "Maillots, ballons et tenues d’équipe"
+  },
+  {
+    "id": "combat-arts-martiaux",
+    "nom": "Combat & arts martiaux",
+    "description": "Boxe, MMA, judo et karaté"
+  },
+  {
+    "id": "fitness-musculation",
+    "nom": "Fitness & musculation",
+    "description": "Compression, salle et performance"
+  },
+  {
+    "id": "casual-ville",
+    "nom": "Casual & ville",
+    "description": "Du quotidien au statement"
+  },
+  {
+    "id": "wax-heritage",
+    "nom": "Wax & héritage",
+    "description": "Géométries inspirées des tissus d’Afrique de l’Ouest"
+  },
+  {
+    "id": "nature-bambou",
+    "nom": "Nature & bambou",
+    "description": "Feuillages, pluie, jardins et camouflages naturels"
+  },
+  {
+    "id": "minimaliste",
+    "nom": "Minimaliste",
+    "description": "Ton sur ton, textures discrètes"
+  },
+  {
+    "id": "premium-broderie",
+    "nom": "Premium & broderie",
+    "description": "Pièces habillées, finitions brodées"
+  },
+  {
+    "id": "ete-vacances",
+    "nom": "Été & vacances",
+    "description": "Plage, soleil et couleurs vives"
+  }
+]

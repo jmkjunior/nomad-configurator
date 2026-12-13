@@ -1,0 +1,42 @@
+[
+  {
+    "motif": "basket-ball",
+    "forme": "basket"
+  },
+  {
+    "motif": "^ballon",
+    "forme": "soccer"
+  },
+  {
+    "motif": "^sac (à dos|à main|bandoulière|seau|de sport|à roulettes|de combat|de judo|de boxe|de musculation)|^pochette|^trousse|^porte-monnaie|^valise",
+    "forme": "bag"
+  },
+  {
+    "motif": "casquette|bonnet|beanie|chapeau|^bob$|^casque",
+    "forme": "cap"
+  },
+  {
+    "motif": "hoodie|à capuche",
+    "forme": "hoodie"
+  },
+  {
+    "motif": "veste|blouson|manteau|trench|doudoune",
+    "forme": "hoodie"
+  },
+  {
+    "motif": "sweat|^pull|gilet(?! lesté)",
+    "forme": "sweat"
+  },
+  {
+    "motif": "pantalon|jean|chino|jogger|legging|survêtement|bermuda|jogging|combinaison",
+    "forme": "pants"
+  },
+  {
+    "motif": "short|jupe|culotte|^slip|boxer|caleçon|string",
+    "forme": "shorts"
+  },
+  {
+    "motif": "t-shirt|maillot|débardeur|chemise|polo|top|crop|blouse|rashguard|kimono|gi$|^gi de|chasuble|sleeveless|pyjama haut|peignoir|nuisette|robe|tenue|brassière|soutien|gilet lesté|vêtements|sous-vêtements|paréo",
+    "forme": "shirt"
+  }
+]

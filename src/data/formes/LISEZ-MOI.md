@@ -1,0 +1,1 @@
+Chaque entrée de `formes.json` décrit une forme 3D : son constructeur (`builder`, dans `src/three/formes/`), la façon dont l'image s'enroule autour (`enroulement`) et la place du petit logo NOMAD (`logo`). `regles-forme.json` associe un mot du nom d'article à une forme (le premier qui correspond gagne).

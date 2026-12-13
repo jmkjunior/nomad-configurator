@@ -1,0 +1,258 @@
+{
+  "categorieId": "07-vestes-exterieur",
+  "articles": [
+    {
+      "id": "07-veste-legere",
+      "nom": "Veste légère",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-a-capuche",
+      "nom": "Veste à capuche",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-sans-manches",
+      "nom": "Veste sans manches",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-mi-saison",
+      "nom": "Veste mi-saison",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-dhiver",
+      "nom": "Veste d’hiver",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-en-jean",
+      "nom": "Veste en jean",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-en-cuir",
+      "nom": "Veste en cuir",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-bomber",
+      "nom": "Veste bomber",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-blouson",
+      "nom": "Veste blouson",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-parka",
+      "nom": "Veste parka",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-coupe-vent",
+      "nom": "Veste coupe-vent",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-impermeable",
+      "nom": "Veste imperméable",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-matelassee",
+      "nom": "Veste matelassée",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-polaire",
+      "nom": "Veste polaire",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-de-survetement",
+      "nom": "Veste de survêtement",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-veste-softshell",
+      "nom": "Veste softshell",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-blouson-zippe",
+      "nom": "Blouson zippé",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-blouson-a-capuche",
+      "nom": "Blouson à capuche",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-manteau-long",
+      "nom": "Manteau long",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-manteau-trois-quarts",
+      "nom": "Manteau trois-quarts",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-trench-coat",
+      "nom": "Trench coat",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-doudoune",
+      "nom": "Doudoune",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "07-doudoune-sans-manches",
+      "nom": "Doudoune sans manches",
+      "categorieId": "07-vestes-exterieur",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    }
+  ]
+}

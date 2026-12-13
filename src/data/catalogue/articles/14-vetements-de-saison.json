@@ -1,0 +1,137 @@
+{
+  "categorieId": "14-vetements-de-saison",
+  "articles": [
+    {
+      "id": "14-vetements-thermiques",
+      "nom": "Vêtements thermiques",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-sous-vetements-thermiques",
+      "nom": "Sous-vêtements thermiques",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-veste-impermeable",
+      "nom": "Veste imperméable",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-pantalon-de-pluie",
+      "nom": "Pantalon de pluie",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "pants",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-vetements-dete-legers",
+      "nom": "Vêtements d’été légers",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-short-de-bain",
+      "nom": "Short de bain",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-maillot-de-bain",
+      "nom": "Maillot de bain",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-pareo",
+      "nom": "Paréo",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-vetements-de-mi-saison",
+      "nom": "Vêtements de mi-saison",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-veste-polaire",
+      "nom": "Veste polaire",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-pull-en-laine",
+      "nom": "Pull en laine",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "sweat",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "14-veste-en-laine",
+      "nom": "Veste en laine",
+      "categorieId": "14-vetements-de-saison",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "hoodie",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    }
+  ]
+}

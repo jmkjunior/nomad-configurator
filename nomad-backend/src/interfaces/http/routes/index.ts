@@ -1,13 +1,18 @@
 import { Router } from 'express';
-import { CatalogueController } from '../controllers/CatalogueController';
 import authRoutes from './auth.routes';
+import catalogueRoutes from './catalogue.routes';
+import orderRoutes from './order.routes';
+import paymentRoutes from './payment.routes';
+import uploadRoutes from './upload.routes';
 
 const router = Router();
-const catalogueController = new CatalogueController();
 
 router.use('/auth', authRoutes);
-
-router.get('/catalogue', catalogueController.getCatalogue.bind(catalogueController));
+router.use('/catalogue', catalogueRoutes);
+router.use('/techniques', catalogueRoutes);
+router.use('/orders', orderRoutes);
+router.use('/payment', paymentRoutes);
+router.use('/upload', uploadRoutes);
 
 router.get('/health', (req, res) => {
   res.json({ status: 'OK', timestamp: new Date().toISOString() });

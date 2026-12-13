@@ -1,0 +1,338 @@
+# NOMAD Sport — Guide d'intégration complet
+# Tous les ZIPs dans l'ordre d'installation
+# Chemins basés sur ta structure réelle du projet
+
+BACKEND  = C:\PROJET-PERSO\nomad-configurator\nomad-backend
+FRONTEND = C:\PROJET-PERSO\nomad-configurator\src
+
+====================================================================
+ZIP 1 — NOMAD_Final_Complete.zip  (BASE DU BACKEND)
+====================================================================
+Ce ZIP est la fondation. À faire EN PREMIER.
+
+CONTENU :
+  nomad_final/backend/routes/server.ts              → serveur Express
+  nomad_final/backend/routes/auth.routes.ts         → login, register, reset
+  nomad_final/backend/routes/catalogue.routes.ts    → produits, techniques
+  nomad_final/backend/routes/order.routes.ts        → commandes
+  nomad_final/backend/routes/payment.routes.ts      → Stripe + CinetPay
+  nomad_final/backend/routes/upload.routes.ts       → Cloudinary
+  nomad_final/backend/middleware/auth.middleware.ts → JWT middleware
+  nomad_final/backend/services/email.service.ts     → Resend emails
+  nomad_final/backend/prisma/schema.prisma          → schéma BDD
+  nomad_final/backend/prisma/seed.ts                → 511 articles + admin
+  nomad_final/frontend/hooks/index.js               → hooks React de base
+  nomad_final/deploy/vercel.json                    → config Vercel
+  nomad_final/deploy/render.yaml                    → config Render
+  nomad_final/deploy/.env.example                   → variables d'env
+
+OÙ COPIER :
+  backend/routes/server.ts           → %BACKEND%\src\main\server.ts
+  backend/routes/auth.routes.ts      → %BACKEND%\src\interfaces\http\routes\auth.routes.ts
+  backend/routes/catalogue.routes.ts → %BACKEND%\src\interfaces\http\routes\catalogue.routes.ts
+  backend/routes/order.routes.ts     → %BACKEND%\src\interfaces\http\routes\order.routes.ts
+  backend/routes/payment.routes.ts   → %BACKEND%\src\interfaces\http\routes\payment.routes.ts
+  backend/routes/upload.routes.ts    → %BACKEND%\src\interfaces\http\routes\upload.routes.ts
+  backend/middleware/auth.middleware.ts → %BACKEND%\src\interfaces\http\middlewares\auth.ts
+  backend/services/email.service.ts  → %BACKEND%\src\infrastructure\services\email.service.ts
+  backend/prisma/schema.prisma       → %BACKEND%\prisma\schema.prisma
+  backend/prisma/seed.ts             → %BACKEND%\prisma\seed.ts
+  frontend/hooks/index.js            → %FRONTEND%\hooks\index.js
+  deploy/vercel.json                 → C:\PROJET-PERSO\nomad-configurator\vercel.json
+  deploy/render.yaml                 → %BACKEND%\render.yaml
+  deploy/.env.example                → %BACKEND%\.env.example
+
+COMMANDES APRÈS COPIE :
+  cd %BACKEND%
+  npm install
+  npx prisma migrate dev --name init
+  npx prisma db seed
+  npm run dev
+
+
+====================================================================
+ZIP 2 — NOMAD_Features_Complete.zip  (PANIER, ADMIN, PWA)
+====================================================================
+Ajoute le panier, la wishlist, les promos, l'admin et la PWA.
+À faire APRÈS le ZIP 1.
+
+CONTENU :
+  backend/routes/cart.routes.ts      → panier + wishlist + promos + parrainage
+  backend/routes/admin.routes.ts     → dashboard admin
+  backend/routes/misc.routes.ts      → adresses, newsletter
+  frontend/hooks/features.js         → useCart, useWishlist, usePromo...
+  frontend/components/admin/AdminDashboard.js
+  frontend/components/marketing/MarketingComponents.js
+  frontend/components/client/ClientPages.js
+  frontend/components/client/Checkout.js
+  pwa/sw.js                          → Service Worker
+  pwa/manifest.json                  → PWA manifest
+
+OÙ COPIER :
+  cart.routes.ts   → %BACKEND%\src\interfaces\http\routes\cart.routes.ts
+  admin.routes.ts  → %BACKEND%\src\interfaces\http\routes\admin.routes.ts
+  misc.routes.ts   → %BACKEND%\src\interfaces\http\routes\misc.routes.ts
+  features.js      → %FRONTEND%\hooks\features.js
+  AdminDashboard.js       → %FRONTEND%\components\admin\AdminDashboard.js
+  MarketingComponents.js  → %FRONTEND%\components\marketing\MarketingComponents.js
+  ClientPages.js          → %FRONTEND%\components\client\ClientPages.js
+  Checkout.js             → %FRONTEND%\components\client\Checkout.js
+  sw.js            → C:\PROJET-PERSO\nomad-configurator\public\sw.js
+  manifest.json    → C:\PROJET-PERSO\nomad-configurator\public\manifest.json
+
+AJOUTER DANS server.ts :
+  import cartRoutes  from './routes/cart.routes';
+  import adminRoutes from './routes/admin.routes';
+  import miscRoutes  from './routes/misc.routes';
+
+  app.use('/api/cart',      cartRoutes);
+  app.use('/api/admin',     adminRoutes);
+  app.use('/api/addresses', miscRoutes);
+  app.use('/api',           miscRoutes);
+
+MIGRATION BDD :
+  npx prisma migrate dev --name add_features
+
+
+====================================================================
+ZIP 3 — NOMAD_Admin.zip  (ADMIN COMPLET V3 — 32 SECTIONS)
+====================================================================
+L'interface admin complète avec finance, sourcing, livraison, paramètres.
+
+CONTENU :
+  NomadAdmin_v3.js    → Admin principal (32 sections, sidebar groupée)
+  FinanceModule.js    → 7 sections finance
+  SourcingModule.js   → 3 sections sourcing Asie
+  LivraisonModule.js  → 4 sections livraison CI
+  ParametresModule.js → 7 sections paramètres
+
+OÙ COPIER :
+  Tous les fichiers → %FRONTEND%\components\admin\
+
+  NomadAdmin_v3.js    → %FRONTEND%\components\admin\NomadAdmin.js
+  FinanceModule.js    → %FRONTEND%\components\admin\FinanceModule.js
+  SourcingModule.js   → %FRONTEND%\components\admin\SourcingModule.js
+  LivraisonModule.js  → %FRONTEND%\components\admin\LivraisonModule.js
+  ParametresModule.js → %FRONTEND%\components\admin\ParametresModule.js
+
+AJOUTER DANS App.js :
+  import NomadAdmin from './components/admin/NomadAdmin';
+  // Dans le rendu :
+  if (window.location.pathname === '/admin') return <NomadAdmin />;
+
+
+====================================================================
+ZIP 4 — NOMAD_Pages_Frontend.zip  (PAGES CLIENT)
+====================================================================
+Toutes les pages visibles par le client final.
+
+CONTENU :
+  AuthPages.js     → Login, Register, ForgotPassword, ResetPassword
+  ProfilePage.js   → Profil (5 onglets)
+  OrdersPage.js    → Mes commandes + timeline + retour
+  CheckoutPage.js  → Paiement + OrderSuccess
+  App.integration.js → Router complet pour App.js
+
+OÙ COPIER :
+  AuthPages.js    → %FRONTEND%\components\auth\AuthPages.js
+  ProfilePage.js  → %FRONTEND%\components\client\ProfilePage.js
+  OrdersPage.js   → %FRONTEND%\components\client\OrdersPage.js
+  CheckoutPage.js → %FRONTEND%\components\client\CheckoutPage.js
+  App.integration.js → Ouvrir et copier le contenu dans %FRONTEND%\App.js
+
+ROUTES BACKEND À AJOUTER dans auth.routes.ts :
+  PATCH  /api/auth/me/update        → modifier le profil
+  POST   /api/auth/change-password  → changer le mot de passe
+  DELETE /api/auth/delete-account   → supprimer le compte
+  POST   /api/auth/logout-all       → déconnecter tous les appareils
+  (Le code exact est dans README_pages.md)
+
+
+====================================================================
+ZIP 5 — NOMAD_PDF_Factures.zip  (FACTURES PDF)
+====================================================================
+Génération de factures PDF + envoi email automatique.
+
+CONTENU :
+  invoice.service.ts → Génération PDF avec PDFKit
+  invoice.routes.ts  → Routes API (download, email, batch)
+  useInvoice.js      → Hook React + boutons
+
+OÙ COPIER :
+  invoice.service.ts → %BACKEND%\src\infrastructure\services\invoice.service.ts
+  invoice.routes.ts  → %BACKEND%\src\interfaces\http\routes\invoice.routes.ts
+  useInvoice.js      → %FRONTEND%\hooks\useInvoice.js
+
+INSTALLER :
+  cd %BACKEND%
+  npm install pdfkit
+  npm install -D @types/pdfkit
+
+AJOUTER DANS server.ts :
+  import invoiceRoutes from './routes/invoice.routes';
+  app.use('/api/invoices', invoiceRoutes);
+
+CORRIGER L'IMPORT du middleware dans invoice.routes.ts :
+  Remplacer : import { authMiddleware } from '../middleware/auth.middleware';
+  Par :       import { authMiddleware } from '../../middlewares/auth';
+
+
+====================================================================
+ZIP 6 — NOMAD_Comparateur_Templates.zip  (COMPARATEUR + DESIGNS)
+====================================================================
+Comparateur de produits côte à côte + galerie 20 templates.
+
+CONTENU :
+  ProductComparator.js → Comparer jusqu'à 3 produits
+  TemplateGallery.js   → 20 templates designs prédéfinis
+  useTemplates.js      → Hook d'application des templates
+
+OÙ COPIER :
+  ProductComparator.js → %FRONTEND%\components\catalogue\ProductComparator.js
+  TemplateGallery.js   → %FRONTEND%\components\configurateur\TemplateGallery.js
+  useTemplates.js      → %FRONTEND%\hooks\useTemplates.js
+
+
+====================================================================
+ZIP 7 — NOMAD_Mode_Equipe.zip  (COMMANDES ÉQUIPE)
+====================================================================
+Mode équipe avec noms/numéros individuels + prix dégressifs.
+
+CONTENU :
+  TeamMode.js      → Interface React complète
+  team.routes.ts   → Routes API backend
+
+OÙ COPIER :
+  TeamMode.js    → %FRONTEND%\components\configurateur\TeamMode.js
+  team.routes.ts → %BACKEND%\src\interfaces\http\routes\team.routes.ts
+
+AJOUTER DANS server.ts :
+  import teamRoutes from './routes/team.routes';
+  app.use('/api/orders', teamRoutes);
+
+CORRIGER L'IMPORT du middleware dans team.routes.ts :
+  Remplacer : import { authMiddleware } from '../middleware/auth.middleware';
+  Par :       import { authMiddleware } from '../../middlewares/auth';
+
+
+====================================================================
+ZIP 8 — NOMAD_3D_Suite.zip  (MODÈLES 3D MESHY)
+====================================================================
+Scripts Python pour générer les 511 modèles 3D GLB + viewer React.
+À faire EN DERNIER une fois tout le reste fonctionnel.
+
+CONTENU :
+  config/config.py          → Configuration (clé API, paramètres)
+  downloader/downloader.py  → Génère + télécharge les 511 modèles
+  downloader/check_models.py → Vérifie les modèles manquants
+  viewer/ModelViewer.jsx    → Viewer 3D React (Three.js)
+  viewer/LayerPanel.jsx     → Panel calques texte/logo
+  viewer/useGlbUrl.js       → Hook URL modèle 3D
+
+PRÉREQUIS :
+  1. Créer un compte sur https://meshy.ai
+  2. Aller dans Settings → API Keys
+  3. Copier ta clé (commence par msy_...)
+
+OÙ COPIER :
+  config.py     → C:\PROJET-PERSO\nomad-configurator\scripts-3d\config.py
+  downloader.py → C:\PROJET-PERSO\nomad-configurator\scripts-3d\downloader.py
+  check_models.py → C:\PROJET-PERSO\nomad-configurator\scripts-3d\check_models.py
+  ModelViewer.jsx → %FRONTEND%\components\3d\ModelViewer.jsx
+  LayerPanel.jsx  → %FRONTEND%\components\3d\LayerPanel.jsx
+  useGlbUrl.js    → %FRONTEND%\hooks\useGlbUrl.js
+
+ÉDITER config.py — remplacer la clé API :
+  MESHY_API_KEY = "msy_TON_API_KEY_ICI"
+
+INSTALLER les dépendances Python :
+  pip install requests
+
+LANCER la génération :
+  cd C:\PROJET-PERSO\nomad-configurator\scripts-3d
+  python downloader.py
+
+  → Cela crée un dossier /models/ avec les 511 fichiers .glb
+  → Durée : 2-4 heures selon le plan Meshy
+  → Les modèles sont ensuite uploadés sur Cloudinary automatiquement
+
+
+====================================================================
+RÉSUMÉ — ORDRE D'INSTALLATION RECOMMANDÉ
+====================================================================
+
+  ÉTAPE 1  →  ZIP 1 : NOMAD_Final_Complete      (backend de base)
+  ÉTAPE 2  →  ZIP 2 : NOMAD_Features_Complete   (panier, admin, PWA)
+  ÉTAPE 3  →  ZIP 3 : NOMAD_Admin               (admin v3 complet)
+  ÉTAPE 4  →  ZIP 4 : NOMAD_Pages_Frontend      (pages client)
+  ÉTAPE 5  →  ZIP 5 : NOMAD_PDF_Factures        (factures PDF)
+  ÉTAPE 6  →  ZIP 6 : NOMAD_Comparateur_Templates (comparateur + designs)
+  ÉTAPE 7  →  ZIP 7 : NOMAD_Mode_Equipe         (commandes équipe)
+  ÉTAPE 8  →  ZIP 8 : NOMAD_3D_Suite            (modèles 3D — après compte Meshy)
+
+
+====================================================================
+COMMANDES DE DÉMARRAGE RAPIDE
+====================================================================
+
+  # Backend
+  cd C:\PROJET-PERSO\nomad-configurator\nomad-backend
+  npm install
+  npx prisma migrate dev --name init
+  npx prisma db seed
+  npm run dev          → http://localhost:5001
+
+  # Frontend
+  cd C:\PROJET-PERSO\nomad-configurator
+  npm start            → http://localhost:3000
+
+  # Admin
+  http://localhost:3000/admin
+  Login : admin@nomad.com / admin123
+
+
+====================================================================
+VARIABLES D'ENVIRONNEMENT (.env dans nomad-backend/)
+====================================================================
+
+  DATABASE_URL="file:../prisma/dev.db"   ← SQLite en dev
+  PORT=5001
+  JWT_SECRET="nomad_super_secret_2025"
+  FRONTEND_URL="http://localhost:3000"
+  BACKEND_URL="http://localhost:5001"
+
+  # Paiement (mettre tes vraies clés plus tard)
+  STRIPE_SECRET_KEY="sk_test_..."
+  STRIPE_WEBHOOK_SECRET="whsec_..."
+  CINETPAY_API_KEY="..."
+  CINETPAY_SITE_ID="..."
+
+  # Upload images
+  CLOUDINARY_CLOUD_NAME="..."
+  CLOUDINARY_API_KEY="..."
+  CLOUDINARY_API_SECRET="..."
+
+  # Emails
+  RESEND_API_KEY="re_..."
+  RESEND_DOMAIN="nomad-sport.com"
+
+  # 3D (à ajouter quand tu as le compte Meshy)
+  MESHY_API_KEY="msy_..."
+
+
+====================================================================
+POINT IMPORTANT SUR L'IMPORT DU MIDDLEWARE
+====================================================================
+
+Dans TOUS les fichiers .ts qu'on a créés (invoice.routes.ts,
+team.routes.ts), l'import du middleware doit être :
+
+  import { authMiddleware } from '../../middlewares/auth';
+
+Parce que dans TON projet, le middleware est dans :
+  src/interfaces/http/middlewares/auth.ts
+
+Et les routes sont dans :
+  src/interfaces/http/routes/
+
+Donc le chemin relatif est : ../../middlewares/auth

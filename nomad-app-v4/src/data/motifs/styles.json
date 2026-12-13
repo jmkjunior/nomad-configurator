@@ -1,0 +1,767 @@
+[
+  {
+    "id": "rvf",
+    "nom": "Fines",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "rvl",
+    "nom": "Larges",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "rh",
+    "nom": "Horizontales",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "rd",
+    "nom": "Diagonales",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "race",
+    "nom": "Racing",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "pin",
+    "nom": "Pinstripe",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "d8",
+    "nom": "Damier",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "d16",
+    "nom": "Damier fin",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "vichy",
+    "nom": "Vichy",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "los",
+    "nom": "Losanges",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "tart",
+    "nom": "Tartan",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "pois",
+    "nom": "Pois",
+    "groupe": "Points"
+  },
+  {
+    "id": "gpois",
+    "nom": "Gros pois",
+    "groupe": "Points"
+  },
+  {
+    "id": "mpois",
+    "nom": "Micro-pois",
+    "groupe": "Points"
+  },
+  {
+    "id": "half",
+    "nom": "Halftone",
+    "groupe": "Points"
+  },
+  {
+    "id": "vag",
+    "nom": "Vagues",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "ond",
+    "nom": "Ondes fines",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "zig",
+    "nom": "Zigzag",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "chev",
+    "nom": "Chevrons",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "camo1",
+    "nom": "Classique",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo2",
+    "nom": "Urbain",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo3",
+    "nom": "Forêt",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo4",
+    "nom": "Pixel",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "gv",
+    "nom": "Vertical",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "gh",
+    "nom": "Horizontal",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "gd",
+    "nom": "Diagonal",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "gr",
+    "nom": "Radial",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "aur",
+    "nom": "Aurore",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "tie",
+    "nom": "Tie-dye",
+    "groupe": "Organique"
+  },
+  {
+    "id": "mar",
+    "nom": "Marbre",
+    "groupe": "Organique"
+  },
+  {
+    "id": "spl",
+    "nom": "Éclaboussures",
+    "groupe": "Organique"
+  },
+  {
+    "id": "aqu",
+    "nom": "Aquarelle",
+    "groupe": "Organique"
+  },
+  {
+    "id": "hex",
+    "nom": "Hexagones",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "tri",
+    "nom": "Triangles",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "gri",
+    "nom": "Grille",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "cer",
+    "nom": "Cible",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "eto",
+    "nom": "Étoiles",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "grain",
+    "nom": "Grain",
+    "groupe": "Textures"
+  },
+  {
+    "id": "sable",
+    "nom": "Sable",
+    "groupe": "Textures"
+  },
+  {
+    "id": "carb",
+    "nom": "Carbone",
+    "groupe": "Textures"
+  },
+  {
+    "id": "scan",
+    "nom": "Lignes",
+    "groupe": "Textures"
+  },
+  {
+    "id": "rdf",
+    "nom": "Diagonales fines",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "rdl",
+    "nom": "Diagonales larges",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "rhf",
+    "nom": "Horizontales fines",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "rhl",
+    "nom": "Horizontales larges",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "marin",
+    "nom": "Marinière",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "duo",
+    "nom": "Double rayure",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "trio",
+    "nom": "Triple rayure",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "bayad",
+    "nom": "Bayadère",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "degr-r",
+    "nom": "Rayures dégradées",
+    "groupe": "Rayures"
+  },
+  {
+    "id": "d4",
+    "nom": "Damier géant",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "d32",
+    "nom": "Damier micro",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "fen",
+    "nom": "Fenêtre",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "madras",
+    "nom": "Madras",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "tatt",
+    "nom": "Tattersall",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "argyle",
+    "nom": "Argyle",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "pdp",
+    "nom": "Pied-de-poule",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "dd",
+    "nom": "Damier diagonal",
+    "groupe": "Carreaux"
+  },
+  {
+    "id": "pois2",
+    "nom": "Pois mixtes",
+    "groupe": "Points"
+  },
+  {
+    "id": "poisg",
+    "nom": "Pois alignés",
+    "groupe": "Points"
+  },
+  {
+    "id": "confet",
+    "nom": "Confettis",
+    "groupe": "Points"
+  },
+  {
+    "id": "anneaux",
+    "nom": "Anneaux",
+    "groupe": "Points"
+  },
+  {
+    "id": "dalma",
+    "nom": "Dalmatien",
+    "groupe": "Points"
+  },
+  {
+    "id": "pcarre",
+    "nom": "Petits carrés",
+    "groupe": "Points"
+  },
+  {
+    "id": "pcroix",
+    "nom": "Petites croix",
+    "groupe": "Points"
+  },
+  {
+    "id": "half2",
+    "nom": "Halftone en diagonale",
+    "groupe": "Points"
+  },
+  {
+    "id": "vag2",
+    "nom": "Grandes vagues",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "vag3",
+    "nom": "Vagues doubles",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "sinus",
+    "nom": "Sinusoïdes croisées",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "seig",
+    "nom": "Vagues japonaises",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "zig2",
+    "nom": "Zigzag fin",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "chev2",
+    "nom": "Chevrons géants",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "epi",
+    "nom": "Épis",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "houle",
+    "nom": "Houle",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "cour",
+    "nom": "Courants",
+    "groupe": "Ondes"
+  },
+  {
+    "id": "camo5",
+    "nom": "Désert",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo6",
+    "nom": "Woodland",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo7",
+    "nom": "Pixel fin",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo8",
+    "nom": "Facettes",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo9",
+    "nom": "Marine micro",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "camo10",
+    "nom": "Neige",
+    "groupe": "Camouflage"
+  },
+  {
+    "id": "gv2",
+    "nom": "Vertical inversé",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "gh2",
+    "nom": "Horizontal inversé",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "gd2",
+    "nom": "Diagonal inversé",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "paliers",
+    "nom": "Dégradé par paliers",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "bloc-h",
+    "nom": "Bloc du haut",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "bloc-v",
+    "nom": "Bloc de gauche",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "bloc-d",
+    "nom": "Bloc en diagonale",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "bloc3",
+    "nom": "Bande centrale",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "soleil",
+    "nom": "Rayons de soleil",
+    "groupe": "Dégradés"
+  },
+  {
+    "id": "marb2",
+    "nom": "Marbre dense",
+    "groupe": "Organique"
+  },
+  {
+    "id": "bleach2",
+    "nom": "Taches décolorées",
+    "groupe": "Organique"
+  },
+  {
+    "id": "spiral",
+    "nom": "Tie-dye spirale",
+    "groupe": "Organique"
+  },
+  {
+    "id": "fumee",
+    "nom": "Fumée",
+    "groupe": "Organique"
+  },
+  {
+    "id": "goutte",
+    "nom": "Coulures",
+    "groupe": "Organique"
+  },
+  {
+    "id": "pinceau",
+    "nom": "Coups de pinceau",
+    "groupe": "Organique"
+  },
+  {
+    "id": "encre",
+    "nom": "Éclaboussures d’encre",
+    "groupe": "Organique"
+  },
+  {
+    "id": "craq",
+    "nom": "Craquelé",
+    "groupe": "Organique"
+  },
+  {
+    "id": "eau",
+    "nom": "Ondes d’eau",
+    "groupe": "Organique"
+  },
+  {
+    "id": "galax",
+    "nom": "Galaxie",
+    "groupe": "Organique"
+  },
+  {
+    "id": "losc",
+    "nom": "Losanges pleins",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "tria",
+    "nom": "Triangles alternés",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "hexp",
+    "nom": "Hexagones pleins",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "cercles",
+    "nom": "Cercles entrelacés",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "carrn",
+    "nom": "Carrés emboîtés",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "croix",
+    "nom": "Croix épaisses",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "etoile6",
+    "nom": "Étoiles à six branches",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "pyram",
+    "nom": "Pyramides",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "cubes",
+    "nom": "Cubes",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "mosaiq",
+    "nom": "Mosaïque",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "grecque",
+    "nom": "Grecque",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "rosace",
+    "nom": "Rosaces",
+    "groupe": "Géométrique"
+  },
+  {
+    "id": "lin",
+    "nom": "Lin",
+    "groupe": "Textures"
+  },
+  {
+    "id": "jean",
+    "nom": "Denim",
+    "groupe": "Textures"
+  },
+  {
+    "id": "cuir",
+    "nom": "Cuir",
+    "groupe": "Textures"
+  },
+  {
+    "id": "papier",
+    "nom": "Papier",
+    "groupe": "Textures"
+  },
+  {
+    "id": "toile",
+    "nom": "Toile",
+    "groupe": "Textures"
+  },
+  {
+    "id": "metal",
+    "nom": "Métal brossé",
+    "groupe": "Textures"
+  },
+  {
+    "id": "bruit",
+    "nom": "Bruit fin",
+    "groupe": "Textures"
+  },
+  {
+    "id": "maille",
+    "nom": "Maille",
+    "groupe": "Textures"
+  },
+  {
+    "id": "cote",
+    "nom": "Côtes",
+    "groupe": "Textures"
+  },
+  {
+    "id": "pixn",
+    "nom": "Pixels aléatoires",
+    "groupe": "Textures"
+  },
+  {
+    "id": "leo",
+    "nom": "Léopard",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "zebre",
+    "nom": "Zèbre",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "tigre",
+    "nom": "Tigre",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "girafe",
+    "nom": "Girafe",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "serp",
+    "nom": "Serpent",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "vache",
+    "nom": "Vache",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "plumes",
+    "nom": "Plumes",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "croco",
+    "nom": "Crocodile",
+    "groupe": "Animalier"
+  },
+  {
+    "id": "wax1",
+    "nom": "Cercles concentriques",
+    "groupe": "Wax et pagne"
+  },
+  {
+    "id": "wax2",
+    "nom": "Pétales",
+    "groupe": "Wax et pagne"
+  },
+  {
+    "id": "wax3",
+    "nom": "Gouttes",
+    "groupe": "Wax et pagne"
+  },
+  {
+    "id": "kente",
+    "nom": "Bandes tissées",
+    "groupe": "Wax et pagne"
+  },
+  {
+    "id": "bogo",
+    "nom": "Bogolan",
+    "groupe": "Wax et pagne"
+  },
+  {
+    "id": "cauris",
+    "nom": "Cauris",
+    "groupe": "Wax et pagne"
+  },
+  {
+    "id": "ndop",
+    "nom": "Blocs géométriques",
+    "groupe": "Wax et pagne"
+  },
+  {
+    "id": "racing2",
+    "nom": "Racing double",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "chevs",
+    "nom": "Chevrons sport",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "flam",
+    "nom": "Flammes",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "eclair",
+    "nom": "Éclairs",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "speed",
+    "nom": "Lignes de vitesse",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "drap",
+    "nom": "Damier de course",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "graff",
+    "nom": "Graffiti",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "etoil2",
+    "nom": "Étoiles éparses",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "halfr",
+    "nom": "Halftone radial",
+    "groupe": "Sport et streetwear"
+  },
+  {
+    "id": "fleur",
+    "nom": "Marguerites",
+    "groupe": "Floral et nature"
+  },
+  {
+    "id": "feuil",
+    "nom": "Feuilles",
+    "groupe": "Floral et nature"
+  },
+  {
+    "id": "palme",
+    "nom": "Palmes",
+    "groupe": "Floral et nature"
+  },
+  {
+    "id": "bambou",
+    "nom": "Bambous",
+    "groupe": "Floral et nature"
+  },
+  {
+    "id": "pluie",
+    "nom": "Pluie",
+    "groupe": "Floral et nature"
+  },
+  {
+    "id": "ceris",
+    "nom": "Fleurs de cerisier",
+    "groupe": "Floral et nature"
+  },
+  {
+    "id": "herbe",
+    "nom": "Herbe",
+    "groupe": "Floral et nature"
+  }
+]

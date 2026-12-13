@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bleach-art",
+    "nom": "Bleach Art",
+    "description": "Effet décoloré unique sur le textile",
+    "supplement": 10000
+  },
+  {
+    "id": "broderie",
+    "nom": "Broderie",
+    "description": "Finition brodée haut de gamme",
+    "supplement": 15000
+  },
+  {
+    "id": "sublimation",
+    "nom": "Sublimation Pro-Tech",
+    "description": "Impression HD résistante dans le temps",
+    "supplement": 12000
+  }
+]

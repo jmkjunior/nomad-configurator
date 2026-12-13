@@ -1,0 +1,1 @@
+Paiement (mobile money, carte).

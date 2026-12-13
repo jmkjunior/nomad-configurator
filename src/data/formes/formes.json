@@ -1,0 +1,152 @@
+[
+  {
+    "id": "shirt",
+    "nom": "Haut (t-shirt, maillot, chemise)",
+    "builder": "buildShirt",
+    "enroulement": {
+      "mode": "rectangle",
+      "ax": 1.2,
+      "az": 0.49,
+      "cy": 0
+    },
+    "logo": [
+      -0.5,
+      0.55
+    ]
+  },
+  {
+    "id": "hoodie",
+    "nom": "Capuche et vestes",
+    "builder": "buildHoodie",
+    "enroulement": {
+      "mode": "rectangle",
+      "ax": 1.25,
+      "az": 0.49,
+      "cy": 0
+    },
+    "logo": [
+      -0.5,
+      0.4
+    ]
+  },
+  {
+    "id": "sweat",
+    "nom": "Sweat et pull",
+    "builder": "buildSweat",
+    "enroulement": {
+      "mode": "rectangle",
+      "ax": 1.2,
+      "az": 0.49,
+      "cy": 0
+    },
+    "logo": [
+      -0.5,
+      0.45
+    ]
+  },
+  {
+    "id": "soccer",
+    "nom": "Ballon rond",
+    "builder": "buildSoccer",
+    "enroulement": {
+      "mode": "sphere",
+      "ax": 1.2,
+      "az": 0,
+      "cy": 0
+    },
+    "logo": [
+      0,
+      -0.55
+    ]
+  },
+  {
+    "id": "basket",
+    "nom": "Ballon de basket",
+    "builder": "buildBasket",
+    "enroulement": {
+      "mode": "sphere",
+      "ax": 1.2,
+      "az": 0,
+      "cy": 0
+    },
+    "logo": [
+      0,
+      -0.55
+    ]
+  },
+  {
+    "id": "pants",
+    "nom": "Pantalon",
+    "builder": "buildPants",
+    "enroulement": {
+      "mode": "rectangle",
+      "ax": 0.58,
+      "az": 0.3,
+      "cy": 0
+    },
+    "logo": [
+      -0.3,
+      0.55
+    ]
+  },
+  {
+    "id": "shorts",
+    "nom": "Short et jupe",
+    "builder": "buildShorts",
+    "enroulement": {
+      "mode": "rectangle",
+      "ax": 0.58,
+      "az": 0.3,
+      "cy": 0
+    },
+    "logo": [
+      -0.3,
+      0.35
+    ]
+  },
+  {
+    "id": "cap",
+    "nom": "Casquette et bonnet",
+    "builder": "buildCap",
+    "enroulement": {
+      "mode": "sphere",
+      "ax": 0.72,
+      "az": 0,
+      "cy": 0.14
+    },
+    "logo": [
+      0,
+      0.3
+    ]
+  },
+  {
+    "id": "bag",
+    "nom": "Sac",
+    "builder": "buildBag",
+    "enroulement": {
+      "mode": "rectangle",
+      "ax": 0.75,
+      "az": 0.425,
+      "cy": 0
+    },
+    "logo": [
+      0.45,
+      0
+    ]
+  },
+  {
+    "id": "item",
+    "nom": "Objet générique",
+    "builder": "buildBag",
+    "enroulement": {
+      "mode": "rectangle",
+      "ax": 0.75,
+      "az": 0.425,
+      "cy": 0
+    },
+    "logo": [
+      0.45,
+      0
+    ]
+  }
+]

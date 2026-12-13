@@ -1,30 +1,23 @@
+// ============================================================================
+// auth.middleware.ts — Vérification JWT
+// Copie dans : nomad-backend/src/main/middleware/auth.middleware.ts
+// ============================================================================
 import { Request, Response, NextFunction } from 'express';
-import { container } from '../../../infrastructure/di/container';
-import { IJwtService } from '../../../infrastructure/auth/JwtService';
+import jwt from 'jsonwebtoken';
 
 export const authMiddleware = (req: Request, res: Response, next: NextFunction) => {
-  const authHeader = req.headers.authorization;
-  if (!authHeader) {
-    return res.status(401).json({ success: false, message: 'No token provided' });
+  const auth = req.headers.authorization;
+  if (!auth?.startsWith('Bearer ')) {
+    return res.status(401).json({ error: 'Token manquant' });
   }
 
-  const parts = authHeader.split(' ');
-  if (parts.length !== 2) {
-    return res.status(401).json({ success: false, message: 'Token error' });
+  const token = auth.split(' ')[1];
+  try {
+    const decoded = jwt.verify(token, process.env.JWT_SECRET!) as any;
+    (req as any).userId = decoded.userId || decoded.id || decoded.sub;
+    (req as any).userRole = decoded.role || 'USER';
+    next();
+  } catch {
+    return res.status(401).json({ error: 'Token invalide ou expiré' });
   }
-
-  const [scheme, token] = parts;
-  if (!/^Bearer$/i.test(scheme)) {
-    return res.status(401).json({ success: false, message: 'Token malformatted' });
-  }
-
-  const jwtService = container.resolve<IJwtService>('IJwtService');
-  const payload = jwtService.verifyToken(token);
-  if (!payload) {
-    return res.status(401).json({ success: false, message: 'Token invalid' });
-  }
-
-  // Attacher le payload à la requête
-  (req as any).user = payload;
-  next();
 };

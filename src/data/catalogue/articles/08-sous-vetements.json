@@ -1,0 +1,236 @@
+{
+  "categorieId": "08-sous-vetements",
+  "articles": [
+    {
+      "id": "08-boxer",
+      "nom": "Boxer",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-slip",
+      "nom": "Slip",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-calecon",
+      "nom": "Caleçon",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-culotte-classique",
+      "nom": "Culotte classique",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-culotte-taille-haute",
+      "nom": "Culotte taille haute",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-string",
+      "nom": "String",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-soutien-gorge-classique",
+      "nom": "Soutien-gorge classique",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-soutien-gorge-sport",
+      "nom": "Soutien-gorge sport",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-soutien-gorge-push-up",
+      "nom": "Soutien-gorge push-up",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-soutien-gorge-sans-armatures",
+      "nom": "Soutien-gorge sans armatures",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-brassiere",
+      "nom": "Brassière",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-chaussettes-mi-basses",
+      "nom": "Chaussettes mi-basses",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-chaussettes-montantes",
+      "nom": "Chaussettes montantes",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-chaussettes-de-sport",
+      "nom": "Chaussettes de sport",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-chaussettes-fantaisie",
+      "nom": "Chaussettes fantaisie",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-chaussettes-de-compression",
+      "nom": "Chaussettes de compression",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "item",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-pyjama-haut-et-pantalon",
+      "nom": "Pyjama haut et pantalon",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "pants",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-pyjama-short",
+      "nom": "Pyjama short",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shorts",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-nuisette",
+      "nom": "Nuisette",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-peignoir",
+      "nom": "Peignoir",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    },
+    {
+      "id": "08-tenue-dinterieur",
+      "nom": "Tenue d’intérieur",
+      "categorieId": "08-sous-vetements",
+      "sousCategorieId": "general",
+      "sousCategorie": "Général",
+      "forme3d": "shirt",
+      "modele3d": null,
+      "photo": null,
+      "actif": true
+    }
+  ]
+}

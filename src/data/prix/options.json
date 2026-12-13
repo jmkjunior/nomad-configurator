@@ -1,0 +1,6 @@
+{
+  "devise": "F",
+  "calculImages": "parImage",
+  "impressionImage": { "nom": "Impression du design", "supplement": 5000 },
+  "produitDeBaseParDefaut": 35000
+}
